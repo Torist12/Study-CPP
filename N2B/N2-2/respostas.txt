@@ -1,0 +1,23 @@
+Respostas teoricas
+
+1. Classe e Objeto
+A classe é o molde, a definição de como algo deve ser: ela descreve os atributos (dados) e os métodos (comportamentos). O objeto é uma instância da classe, ou seja, algo concreto criado a partir desse molde, com valores próprios nos atributos.
+Analogia: a classe é a planta de uma casa e o objeto é a casa construída. Com a mesma planta posso construir várias casas, cada uma com sua cor, endereço e moradores, mas todas seguem a mesma estrutura.
+
+2. Compilar e executar programa.cpp
+Passo a passo:
+a) Verificar se o g++ está instalado:
+   g++ --version
+   (se não estiver: Se for base debian: sudo apt install g++, se for fedora: sudo dnf install g++)
+b) Entrar na pasta:
+   cd ~/provas
+c) Compilar:
+   g++ programa.cpp -o programa
+d) Executar:
+   ./programa
+
+Opção -o: define o nome do arquivo executável gerado. Se for omitida, o executável recebe o nome padrão a.out (executa-se com ./a.out).
+Por que ./ : o bash procura comandos apenas nos diretórios listados na variável PATH, e a pasta atual normalmente não está nela (por segurança).
+O ./ indica o caminho do arquivo, dizendo que o executável está na pasta atual.
+O que o g++ gera: um arquivo executável em código de máquina nativo, específico para o processador e sistema operacional onde foi compilado. 
+Diferente do Java, que gera bytecode (.class) e precisa da JVM para interpretar/executar, o programa em C++ já está em linguagem de máquina e é executado diretamente pelo sistema operacional, sem depender de máquina virtual.
